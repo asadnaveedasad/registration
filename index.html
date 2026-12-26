@@ -6,12 +6,14 @@
 <meta name="claude:search" content="A glassy tablet-style page for an architect: software courses (Blender, Revit, Photoshop, After Effects, AR/VR, VFX) and architecture services such as planning, design, interiors, 3D renders and walkthrough animation. Visitors ask a question in a floating violet glass bar, open frosted panels with glowing neon icons, pick courses and send a registration or enquiry as a WhatsApp message. Also a course registration landing page or link-in-bio page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&amp;family=Noto+Nastaliq+Urdu:wght@400..700&amp;display=swap" rel="stylesheet">
 <!--
   EASY EDITING
   1) Open this file in a browser and add #edit to the end of the address, then click any text to change it,
      set your WhatsApp number, and press "Download updated file".
   2) Or change the settings in the <script id="cfg"> block below with any text editor.
+  URDU: the <script id="ur"> block holds the Urdu text for each English line. If you change an English line,
+     change it there too, otherwise that line shows in English on the Urdu page.
   LOGO: put your logo image (for example logo.png) next to this file and write "logo": "logo.png" below.
 -->
 <script id="cfg" type="application/json">
@@ -22,7 +24,7 @@
   "updates": [
     "Registration is open for the next batch",
     "Pick one course or combine several",
-    "Message on WhatsApp for fee and class timings"
+    "Message on WhatsApp for class timings"
   ],
   "modes": [
     "Online",
@@ -132,13 +134,88 @@
   ],
   "courses": [
     {
+      "id": "autocad",
+      "name": "AutoCAD",
+      "line": "House plans and 2D drawings",
+      "icon": "plan",
+      "color": "#EE3B3B",
+      "duration": "",
+      "fee": "Rs 10,000 per month",
+      "topics": [
+        "Drawing tools, layers and accurate dimensions",
+        "House floor plans from start to finish",
+        "Sections and elevations",
+        "Printing sheets to scale"
+      ]
+    },
+    {
+      "id": "civildraftsman",
+      "name": "Civil Draftsman",
+      "line": "Site and construction drawings",
+      "icon": "compass",
+      "color": "#1A9BD7",
+      "duration": "",
+      "fee": "Rs 10,000 per month",
+      "topics": [
+        "Reading and preparing site drawings",
+        "Foundation, column and slab details",
+        "Plans, sections and elevations for contractors",
+        "Drawing standards, symbols and scales"
+      ]
+    },
+    {
+      "id": "quantitysurveyor",
+      "name": "Quantity Surveyor",
+      "line": "Material quantities and cost estimates",
+      "icon": "square",
+      "color": "#F2762B",
+      "duration": "",
+      "fee": "Rs 10,000 per month",
+      "topics": [
+        "Taking quantities from drawings",
+        "Bricks, cement, steel and concrete calculations",
+        "Preparing a bill of quantities (BOQ)",
+        "Rates and cost estimates"
+      ]
+    },
+    {
+      "id": "graphicsdesign",
+      "name": "Graphics Design",
+      "line": "Posters, adverts and social media posts",
+      "icon": "image",
+      "color": "#7B5CF0",
+      "duration": "",
+      "fee": "Rs 10,000 per month",
+      "topics": [
+        "Layout, colour and typography basics",
+        "Posters, flyers and adverts",
+        "Logos and business cards",
+        "Social media posts ready to publish"
+      ]
+    },
+    {
+      "id": "dit",
+      "name": "DIT",
+      "line": "Computer and office skills",
+      "icon": "timeline",
+      "color": "#22B45A",
+      "duration": "",
+      "fee": "Rs 10,000 per month",
+      "topics": [
+        "Computer basics and Windows",
+        "Word, Excel and PowerPoint",
+        "Internet, email and online work",
+        "Typing and everyday office tasks"
+      ]
+    },
+    {
       "id": "blender",
       "name": "Blender",
       "line": "3D modelling and photoreal rendering",
       "icon": "cube",
       "color": "#F2762B",
       "duration": "",
-      "fee": "",
+      "fee": "Rs 10,000 per month",
       "topics": [
         "Modelling buildings and interiors from CAD plans",
         "Materials, textures and real-world lighting",
@@ -153,7 +230,7 @@
       "icon": "bim",
       "color": "#2F6BF0",
       "duration": "",
-      "fee": "",
+      "fee": "Rs 10,000 per month",
       "topics": [
         "Walls, floors, roofs and stairs as one live BIM model",
         "Plans, sections and elevations from that model",
@@ -168,7 +245,7 @@
       "icon": "image",
       "color": "#1A9BD7",
       "duration": "",
-      "fee": "",
+      "fee": "Rs 10,000 per month",
       "topics": [
         "Colour grading and retouching renders",
         "Skies, people and planting that look real",
@@ -183,7 +260,7 @@
       "icon": "timeline",
       "color": "#7B5CF0",
       "duration": "",
-      "fee": "",
+      "fee": "Rs 10,000 per month",
       "topics": [
         "Editing walkthrough and fly-through footage",
         "Animated titles, labels and diagrams",
@@ -198,7 +275,7 @@
       "icon": "headset",
       "color": "#22B45A",
       "duration": "",
-      "fee": "",
+      "fee": "Rs 10,000 per month",
       "topics": [
         "Preparing models for real-time viewing",
         "VR walkthroughs on a headset",
@@ -213,7 +290,7 @@
       "icon": "spark",
       "color": "#EE3B3B",
       "duration": "",
-      "fee": "",
+      "fee": "Rs 10,000 per month",
       "topics": [
         "Camera tracking on drone and phone footage",
         "Matching light and shadow to the scene",
@@ -222,6 +299,199 @@
       ]
     }
   ]
+}
+</script>
+<script id="ur" type="application/json">
+{
+ "Updates": "نئی اطلاعات",
+ "Courses": "کورسز",
+ "Register": "داخلہ",
+ "Services": "خدمات",
+ "Ask me": "سوال پوچھیں",
+ "Software courses for Online Work": "آن لائن کام کے لیے سافٹ ویئر کورسز",
+ "AutoCAD, Civil Draftsman, Quantity Surveyor, Graphics Design, DIT, Blender, Revit, Photoshop, After Effects, AR/VR and VFX, taught by a practising architect. Plus planning, design and 3D services for your own projects.": "آٹو کیڈ، سول ڈرافٹس مین، کوانٹٹی سرویئر، گرافکس ڈیزائن، ڈی آئی ٹی، بلینڈر، ریوٹ، فوٹوشاپ، آفٹر ایفیکٹس، اے آر / وی آر اور وی ایف ایکس، ایک تجربہ کار آرکیٹیکٹ سے سیکھیں۔ گھر کا نقشہ، ڈیزائن اور تھری ڈی کا کام بھی کیا جاتا ہے۔",
+ "Open a course to see what you'll learn, add the ones you want, and send your registration straight to my WhatsApp.": "کورس پر دبائیں اور دیکھیں کہ کیا سکھایا جائے گا۔ جو کورس پسند ہو اسے شامل کریں اور فارم سیدھا میرے واٹس ایپ پر بھیج دیں۔",
+ "Your details reach me as a WhatsApp message. I'll reply with the class timings.": "آپ کی معلومات مجھے واٹس ایپ پر ملیں گی۔ میں جواب میں کلاس کے اوقات بتا دوں گا۔",
+ "Full name": "پورا نام",
+ "Your full name": "اپنا پورا نام لکھیں",
+ "WhatsApp number": "واٹس ایپ نمبر",
+ "City": "شہر",
+ "Start typing, for example Lahore": "شہر کا نام لکھیں",
+ "Cities": "شہر",
+ "Preferred mode": "کلاس کیسے لینی ہے؟",
+ "Your level": "آپ کو کتنا آتا ہے؟",
+ "Weekend classes suit me better": "مجھے ہفتہ اور اتوار کی کلاس بہتر ہے",
+ "Anything else?": "کچھ اور کہنا ہے؟",
+ "(optional)": "(ضروری نہیں)",
+ "Preferred days, questions, your university or office": "پسند کے دن، کوئی سوال، آپ کی یونیورسٹی یا دفتر",
+ "Send registration on WhatsApp": "واٹس ایپ پر فارم بھیجیں",
+ "WhatsApp opens with your details filled in. Just press send.": "واٹس ایپ کھلے گا اور آپ کی معلومات لکھی ہوں گی۔ بس بھیجنے کا بٹن دبائیں۔",
+ "Copy message": "پیغام کاپی کریں",
+ "Clear form": "فارم صاف کریں",
+ "Online": "آن لائن",
+ "In person": "کلاس میں آ کر",
+ "Either": "دونوں ٹھیک ہیں",
+ "Choose your level": "یہاں سے چنیں",
+ "Beginner": "بالکل نیا ہوں",
+ "Some experience": "تھوڑا بہت آتا ہے",
+ "Working professional": "یہی کام کرتا ہوں",
+ "Ready to send": "بھیجنے کے لیے تیار",
+ "{n} of 4 done": "4 میں سے {n} مکمل",
+ "Enter your name.": "اپنا نام لکھیں۔",
+ "Enter a WhatsApp number with at least 10 digits.": "اپنا پورا واٹس ایپ نمبر لکھیں۔",
+ "Choose at least one course.": "کم از کم ایک کورس چنیں۔",
+ "WhatsApp is opening with your details. Press send there to finish registering. If it does not open, message {p}.": "واٹس ایپ کھل رہا ہے۔ وہاں بھیجنے کا بٹن دبائیں تو فارم مکمل ہو جائے گا۔ اگر نہ کھلے تو {p} پر پیغام بھیجیں۔",
+ "Message copied. Paste it in WhatsApp to {p}.": "پیغام کاپی ہو گیا۔ اسے واٹس ایپ پر {p} کو بھیج دیں۔",
+ "Copy is blocked here. Send it with the green button, or WhatsApp {p}.": "یہاں کاپی نہیں ہو سکا۔ اوپر والے بٹن سے بھیجیں یا {p} پر واٹس ایپ کریں۔",
+ "Add to registration": "داخلے میں شامل کریں",
+ "Added to registration": "شامل ہو گیا",
+ "Ask about {c}": "{c} کے بارے میں پوچھیں",
+ "Fee: {f}": "فیس: {f}",
+ "Duration: {d}": "مدت: {d}",
+ "{n} topics": "{n} موضوعات",
+ "Rs 10,000 per month": "10,000 روپے ماہانہ",
+ "Registration is open for the next batch": "اگلے بیچ کے داخلے کھلے ہیں",
+ "Pick one course or combine several": "ایک کورس چنیں یا کئی ایک ساتھ",
+ "Message on WhatsApp for class timings": "کلاس کے اوقات کے لیے واٹس ایپ کریں",
+ "Any question or query, or want to ask about the fee? Type it here and ask me directly.": "کوئی سوال ہے یا فیس کے بارے میں پوچھنا ہے؟ یہاں لکھیں اور سیدھا مجھ سے پوچھیں۔",
+ "What will I learn in the course?": "کورس میں کیا سکھایا جائے گا؟",
+ "What is the fee?": "فیس کتنی ہے؟",
+ "When does the next batch start?": "اگلا بیچ کب شروع ہوگا؟",
+ "Are classes online or in person?": "کلاس آن لائن ہے یا آ کر لینی ہے؟",
+ "Can you design my house?": "کیا آپ میرے گھر کا نقشہ بنا دیں گے؟",
+ "How long does a course take?": "کورس کتنے عرصے کا ہے؟",
+ "Ask: {q}": "پوچھیں: {q}",
+ "Press here": "یہاں دبائیں",
+ "Your WhatsApp number": "آپ کا واٹس ایپ نمبر",
+ "Your number, so I can call you back": "اپنا نمبر لکھیں تاکہ رابطہ ہو سکے",
+ "Your message and number go straight to my WhatsApp.": "آپ کا پیغام اور نمبر سیدھا میرے واٹس ایپ پر آئے گا۔",
+ "Use the WhatsApp app on this computer instead?": "کمپیوٹر پر واٹس ایپ ایپ استعمال کرنی ہے؟",
+ "Open it in the app": "ایپ میں کھولیں",
+ "Prefer to talk? Call": "بات کرنی ہے؟ کال کریں:",
+ "Chat on WhatsApp": "واٹس ایپ پر بات کریں",
+ "Question added. Press here to send it on WhatsApp.": "سوال لکھ دیا گیا۔ بھیجنے کے لیے ”یہاں دبائیں“ والا بٹن دبائیں۔",
+ "Question added. Add your number below, then press here.": "سوال لکھ دیا گیا۔ اب نیچے اپنا نمبر لکھیں، پھر ”یہاں دبائیں“ والا بٹن دبائیں۔",
+ "Type your question first, or tap one of the questions below.": "پہلے اپنا سوال لکھیں، یا نیچے سے کوئی سوال چنیں۔",
+ "Add your WhatsApp number so I can reply to you.": "اپنا واٹس ایپ نمبر لکھیں تاکہ جواب دیا جا سکے۔",
+ "Opening your WhatsApp with your message to me. Tap send and it reaches me directly.": "واٹس ایپ کھل رہا ہے۔ وہاں بھیجنے کا بٹن دبائیں تو پیغام مجھے مل جائے گا۔",
+ "Opening WhatsApp Web with your message to me. Tap send and it reaches me directly.": "واٹس ایپ ویب کھل رہا ہے۔ وہاں بھیجنے کا بٹن دبائیں تو پیغام مجھے مل جائے گا۔",
+ "Architecture services": "نقشہ اور ڈیزائن کی خدمات",
+ "Building a house, shop or office? I plan it, design it and show it to you in 3D before construction starts.": "گھر، دکان یا دفتر بنانا ہے؟ میں نقشہ اور ڈیزائن بناتا ہوں اور تعمیر سے پہلے تھری ڈی میں دکھاتا ہوں۔",
+ "Discuss your project": "اپنے کام پر بات کریں",
+ "Courses for architecture students, graduates and working architects, plus planning, design and 3D services for your projects.": "آرکیٹیکچر کے طلبہ، گریجویٹ اور کام کرنے والے آرکیٹیکٹس کے لیے کورسز، اور آپ کے کام کے لیے نقشہ، ڈیزائن اور تھری ڈی۔",
+ "Planning": "نقشہ سازی",
+ "Site plans, floor plans and space planning": "پلاٹ اور گھر کا نقشہ",
+ "Site study and zoning": "پلاٹ کا جائزہ اور جگہ کی تقسیم",
+ "Floor plans that fit your plot and budget": "آپ کے پلاٹ اور بجٹ کے مطابق نقشہ",
+ "Furniture layouts and circulation": "فرنیچر کی جگہ اور آنے جانے کا راستہ",
+ "Architectural design": "عمارت کا ڈیزائن",
+ "From first concept to final elevation": "پہلے خیال سے آخری ایلیویشن تک",
+ "Concept options and massing": "ڈیزائن کے مختلف خیالات",
+ "Front elevation and facade design": "گھر کے سامنے والے حصے کا ڈیزائن",
+ "Material and colour selection": "میٹیریل اور رنگ کا انتخاب",
+ "Interior design": "اندرونی ڈیزائن",
+ "Rooms that look good and work well": "خوبصورت اور کام کے کمرے",
+ "Layouts, ceilings and lighting plans": "کمروں کی ترتیب، چھت اور لائٹس",
+ "Kitchens, bedrooms and lounges": "کچن، بیڈ روم اور لاؤنج",
+ "Material boards before you buy": "خریدنے سے پہلے میٹیریل کا نمونہ",
+ "3D renders": "تھری ڈی تصویریں",
+ "See it before it is built": "بننے سے پہلے دیکھیں",
+ "Photoreal exterior and interior views": "باہر اور اندر کی اصلی جیسی تصویریں",
+ "Day, dusk and night shots": "دن، شام اور رات کے منظر",
+ "Images ready for clients and marketing": "کلائنٹ اور اشتہار کے لیے تیار تصویریں",
+ "3D walkthrough animation": "تھری ڈی ویڈیو",
+ "Walk through your project on video": "ویڈیو میں اپنا گھر گھوم کر دیکھیں",
+ "Exterior fly-through and interior walkthrough": "گھر کے باہر اور اندر کی سیر",
+ "Music, titles and smooth camera paths": "میوزک، عنوان اور ہموار کیمرا",
+ "Formats for Instagram, YouTube and presentations": "انسٹاگرام، یوٹیوب اور پریزنٹیشن کے لیے",
+ "Working drawings": "تعمیراتی ڈرائنگز",
+ "Drawings your contractor can build from": "ٹھیکیدار کے لیے مکمل ڈرائنگز",
+ "Plans, sections and elevations with dimensions": "پیمائش کے ساتھ پلان، سیکشن اور ایلیویشن",
+ "Drawings for approval": "منظوری کے لیے ڈرائنگز",
+ "Door, window and finish schedules": "دروازوں، کھڑکیوں اور فنشنگ کی فہرست",
+ "AutoCAD": "آٹو کیڈ",
+ "House plans and 2D drawings": "گھر کا نقشہ اور ٹو ڈی ڈرائنگ",
+ "Drawing tools, layers and accurate dimensions": "ڈرائنگ ٹولز، لیئرز اور درست پیمائش",
+ "House floor plans from start to finish": "گھر کا مکمل نقشہ شروع سے آخر تک",
+ "Sections and elevations": "سیکشن اور ایلیویشن",
+ "Printing sheets to scale": "درست پیمانے پر پرنٹ نکالنا",
+ "Civil Draftsman": "سول ڈرافٹس مین",
+ "Site and construction drawings": "سائٹ اور تعمیر کی ڈرائنگ",
+ "Reading and preparing site drawings": "سائٹ کی ڈرائنگ پڑھنا اور بنانا",
+ "Foundation, column and slab details": "بنیاد، کالم اور سلیب کی تفصیل",
+ "Plans, sections and elevations for contractors": "ٹھیکیدار کے لیے پلان، سیکشن اور ایلیویشن",
+ "Drawing standards, symbols and scales": "ڈرائنگ کے اصول، نشان اور پیمانے",
+ "Quantity Surveyor": "کوانٹٹی سرویئر",
+ "Material quantities and cost estimates": "میٹیریل کا حساب اور خرچے کا تخمینہ",
+ "Taking quantities from drawings": "ڈرائنگ سے مقدار نکالنا",
+ "Bricks, cement, steel and concrete calculations": "اینٹ، سیمنٹ، سریا اور کنکریٹ کا حساب",
+ "Preparing a bill of quantities (BOQ)": "بی او کیو (BOQ) تیار کرنا",
+ "Rates and cost estimates": "ریٹ اور خرچے کا تخمینہ",
+ "Graphics Design": "گرافکس ڈیزائن",
+ "Posters, adverts and social media posts": "پوسٹر، اشتہار اور سوشل میڈیا پوسٹ",
+ "Layout, colour and typography basics": "ترتیب، رنگ اور لکھائی کی بنیادی باتیں",
+ "Posters, flyers and adverts": "پوسٹر، فلائر اور اشتہار",
+ "Logos and business cards": "لوگو اور بزنس کارڈ",
+ "Social media posts ready to publish": "سوشل میڈیا کے لیے تیار پوسٹ",
+ "DIT": "ڈی آئی ٹی",
+ "Computer and office skills": "کمپیوٹر اور دفتر کا کام",
+ "Computer basics and Windows": "کمپیوٹر اور ونڈوز کی بنیادی باتیں",
+ "Word, Excel and PowerPoint": "ورڈ، ایکسل اور پاورپوائنٹ",
+ "Internet, email and online work": "انٹرنیٹ، ای میل اور آن لائن کام",
+ "Typing and everyday office tasks": "ٹائپنگ اور دفتر کا روزمرہ کام",
+ "Blender": "بلینڈر",
+ "3D modelling and photoreal rendering": "تھری ڈی ماڈل اور اصلی جیسی تصویریں",
+ "Modelling buildings and interiors from CAD plans": "نقشے سے گھر اور کمروں کا تھری ڈی ماڈل",
+ "Materials, textures and real-world lighting": "میٹیریل، ٹیکسچر اور اصلی جیسی روشنی",
+ "Rendering stills in Cycles and Eevee": "سائیکلز اور ایوی میں تصویر بنانا",
+ "Camera angles that sell a design": "ڈیزائن دکھانے کے بہترین کیمرا اینگل",
+ "Revit": "ریوٹ",
+ "BIM modelling and drawing sets": "بِم ماڈل اور مکمل ڈرائنگز",
+ "Walls, floors, roofs and stairs as one live BIM model": "دیوار، فرش، چھت اور سیڑھیاں ایک ہی ماڈل میں",
+ "Plans, sections and elevations from that model": "اسی ماڈل سے پلان، سیکشن اور ایلیویشن",
+ "Custom families and schedules": "اپنی فیملیز اور شیڈول بنانا",
+ "Sheets ready for approval and site": "منظوری اور سائٹ کے لیے تیار شیٹس",
+ "Photoshop": "فوٹوشاپ",
+ "Render post-production and boards": "تصویروں کی صفائی اور پریزنٹیشن بورڈ",
+ "Colour grading and retouching renders": "تصویر کے رنگ اور خامیاں ٹھیک کرنا",
+ "Skies, people and planting that look real": "اصلی جیسا آسمان، لوگ اور پودے",
+ "Photomontage on real site photos": "سائٹ کی اصلی تصویر میں ڈیزائن لگانا",
+ "Presentation boards and portfolio pages": "پریزنٹیشن بورڈ اور پورٹ فولیو",
+ "After Effects": "آفٹر ایفیکٹس",
+ "Walkthrough films and motion graphics": "ویڈیو اور موشن گرافکس",
+ "Editing walkthrough and fly-through footage": "گھر کی تھری ڈی ویڈیو کی ایڈیٹنگ",
+ "Animated titles, labels and diagrams": "حرکت کرتے عنوان، لیبل اور خاکے",
+ "Pacing and transitions for project reels": "ریل کی رفتار اور ٹرانزیشن",
+ "Exporting for Instagram, YouTube and clients": "انسٹاگرام، یوٹیوب اور کلائنٹ کے لیے ویڈیو نکالنا",
+ "AR / VR": "اے آر / وی آر",
+ "Step inside your design": "اپنے ڈیزائن کے اندر جا کر دیکھیں",
+ "Preparing models for real-time viewing": "لائیو دیکھنے کے لیے ماڈل تیار کرنا",
+ "VR walkthroughs on a headset": "وی آر ہیڈسیٹ پر گھر کی سیر",
+ "AR: place a model on a table or site with a phone": "موبائل سے ماڈل کو میز یا پلاٹ پر رکھ کر دیکھنا",
+ "Presenting interactive scenes to clients": "کلائنٹ کو ڈیزائن لائیو دکھانا",
+ "VFX": "وی ایف ایکس",
+ "Put your building into real footage": "اپنی عمارت اصلی ویڈیو میں لگائیں",
+ "Camera tracking on drone and phone footage": "ڈرون اور موبائل ویڈیو کی کیمرا ٹریکنگ",
+ "Matching light and shadow to the scene": "روشنی اور سایہ منظر کے مطابق کرنا",
+ "Compositing a 3D building into video": "ویڈیو میں تھری ڈی عمارت شامل کرنا",
+ "Rain, smoke, glow and other effects": "بارش، دھواں، چمک اور دوسرے ایفیکٹ",
+ "Karachi": "کراچی",
+ "Lahore": "لاہور",
+ "Islamabad": "اسلام آباد",
+ "Rawalpindi": "راولپنڈی",
+ "Faisalabad": "فیصل آباد",
+ "Multan": "ملتان",
+ "Peshawar": "پشاور",
+ "Quetta": "کوئٹہ",
+ "Hyderabad": "حیدرآباد",
+ "Sialkot": "سیالکوٹ",
+ "Gujranwala": "گوجرانوالہ",
+ "Bahawalpur": "بہاولپور",
+ "Sargodha": "سرگودھا",
+ "Sukkur": "سکھر",
+ "Abbottabad": "ایبٹ آباد",
+ "Mardan": "مردان",
+ "Online from abroad": "بیرون ملک سے آن لائن"
 }
 </script>
 <style>
@@ -520,6 +790,37 @@ label.l,.l{font-size:14px;font-weight:650}
 .pill{width:44px;padding:0;justify-content:center}
 .tabs{gap:22px}
 }
+/* Urdu page */
+.lang{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--ink);color:#fff;font:700 16px/1 Archivo,"Noto Nastaliq Urdu",sans-serif;cursor:pointer;white-space:nowrap}
+.lang:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.lang[lang=ur]{line-height:2;padding-bottom:6px}
+.editing .lang{display:none}
+.ur *{font-family:Archivo,"Noto Nastaliq Urdu","Jameel Noori Nastaleeq",sans-serif;letter-spacing:0}
+.ur{line-height:2.1}
+.ur h1{line-height:1.9;font-size:clamp(28px,4.4vw,42px);font-weight:700}
+.ur h2{line-height:2;font-weight:700}
+.ur h3,.ur .svc h3{line-height:2;font-weight:700}
+.ur .cn{font-style:normal;line-height:1.9;font-weight:700}
+.ur .cn small{display:block;text-align:right;font-size:14px;font-weight:600;line-height:1.3}
+.ur .cl,.ur .meta,.ur .ptext,.ur .err{line-height:2}
+.ur .bi li,.ur .svc li,.ur .drop li{padding-left:0;padding-right:20px}
+.ur .bi li::before,.ur .svc li::before,.ur .drop li::before{left:auto;right:2px;top:1em}
+.ur .bi{padding:0 76px 18px 18px}
+.ur .drop{right:auto;left:0}
+.ur .chip{text-align:right;line-height:1.9}
+.ur input[type=tel]{direction:ltr;text-align:right}
+.ur .sel select{padding:4px 14px 8px 44px;line-height:2}
+.ur .sel svg{right:auto;left:14px}
+.ur .sw input:checked+.track .knob{transform:translateX(-22px)}
+.ur .askbar{padding:9px 26px 9px 9px}
+.ur .askrot{left:190px;right:28px;text-align:right;line-height:2.2}
+.ur .marq{direction:ltr}
+.ur .mtrack span{direction:rtl;line-height:2.1;font-weight:700}
+.ur .asknote::before{margin:-2px 0 0 8px}
+.ur .callline a{direction:ltr;display:inline-block}
+.ur .bname,.ur .pill{direction:ltr}
+:root[lang=ur] .fab{right:auto;left:max(16px,env(safe-area-inset-left,0px))}
+@media(max-width:600px){.ur .bi{padding:0 16px 16px}.ur .askbar{padding-right:18px}.ur .askrot{left:150px;right:20px}}
 @media(prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
 </style>
 </head>
@@ -534,6 +835,7 @@ label.l,.l{font-size:14px;font-weight:650}
     <span class="bname" data-e="" data-text="Design Corner Studio">Design Corner Studio</span>
   </div>
   <div class="right">
+    <button type="button" class="lang" id="lang" lang="ur">اردو</button>
     <a class="pill glass" id="pill" href="https://web.whatsapp.com/send?phone=923392332272&amp;text=Assalam%20o%20Alaikum!%20I%20saw%20your%20course%20page." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"></path><path d="M9 9.2c.3 2.6 2.4 4.9 5.2 5.4l1.2-1.4-1.9-1-1 .7c-.9-.4-1.7-1.2-2.1-2.1l.7-1-1-1.9z"></path></svg><span data-render="" data-phone=""></span></a>
     <div class="bellw">
       <button class="bell" id="bell" type="button" aria-expanded="false" aria-controls="drop" aria-label="Updates">
@@ -567,7 +869,7 @@ label.l,.l{font-size:14px;font-weight:650}
 <section class="hero" aria-labelledby="h1">
   <div class="fw"><div class="float titlebox">
     <h1 id="h1" data-e="">Software courses for Online Work</h1>
-    <p data-e="">Blender, Revit, Photoshop, After Effects, AR/VR and VFX, taught by a practising architect. Plus planning, design and 3D services for your own projects.</p>
+    <p data-e="">AutoCAD, Civil Draftsman, Quantity Surveyor, Graphics Design, DIT, Blender, Revit, Photoshop, After Effects, AR/VR and VFX, taught by a practising architect. Plus planning, design and 3D services for your own projects.</p>
   </div></div>
 </section>
 
@@ -582,7 +884,7 @@ label.l,.l{font-size:14px;font-weight:650}
     <div class="regwrap">
     <section class="panel reg" id="s-register" aria-labelledby="h-reg">
       <h2 id="h-reg" data-e="">Register</h2>
-      <p class="help" data-e="">Your details reach me as a WhatsApp message. I'll reply with the fee and class timings.</p>
+      <p class="help" data-e="">Your details reach me as a WhatsApp message. I'll reply with the class timings.</p>
       <div class="prog"><div class="bar" aria-hidden="true"><i id="pbar"></i></div><span class="ptext" id="ptext" data-render=""></span></div>
       <form id="form" novalidate="">
         <div class="fields">
@@ -651,6 +953,12 @@ label.l,.l{font-size:14px;font-weight:650}
 <script>
 {
 const C = JSON.parse(document.getElementById('cfg').textContent);
+/* language: T() gives the Urdu line when Urdu is on, else the English one. Messages to WhatsApp stay English. */
+const UR = JSON.parse(document.getElementById('ur').textContent), LKEY = 'archcourse-lang';
+let lang = 'en';
+const T = (k, v) => { let t = lang === 'ur' && Object.hasOwn(UR, k) ? UR[k] : k; for (const n in v) t = t.replace('{' + n + '}', () => v[n]); return t; };
+const nameHTML = n => lang === 'ur' && T(n) !== n ? esc(T(n)) + '<small dir="ltr">' + esc(n) + '</small>' : esc(n);
+const latin = t => t.replace(/[\u06F0-\u06F9]/g, d => d.charCodeAt(0) - 0x6F0).replace(/[\u0660-\u0669]/g, d => d.charCodeAt(0) - 0x660);
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -695,20 +1003,20 @@ const greet = 'Assalam o Alaikum! ';
 function renderCourses(){
   $('#courses').innerHTML = C.courses.map((c, i) => {
     const on = sel.has(c.id), op = opened.has(i);
-    const meta = [c.duration && `<span class="tag">Duration: ${esc(c.duration)}</span>`, c.fee && `<span class="tag">Fee: ${esc(c.fee)}</span>`].filter(Boolean).join('');
+    const meta = [c.duration && `<span class="tag">${esc(T('Duration: {d}', { d: T(c.duration) }))}</span>`, c.fee && `<span class="tag">${esc(T('Fee: {f}', { f: T(c.fee) }))}</span>`].filter(Boolean).join('');
     return `<article class="crs glass${on ? ' on' : ''}${op ? ' open' : ''}" style="--tint:${TINTS[i % TINTS.length]};--n:${i};--c:${esc(c.color || '#2F6BF0')}" data-i="${i}">
       <span class="tick">${svg('check', 15, 2.6)}</span>
       <div class="head" role="button" tabindex="0" aria-expanded="${op}" aria-controls="cb${i}">
         <span class="tile" style="--c:${esc(c.color || '#2F6BF0')}">${svg(c.icon)}</span>
-        <span class="ct"><span class="cn" data-k="courses.${i}.name">${esc(c.name)}</span><span class="cl" data-k="courses.${i}.line">${esc(c.line)}</span></span>
-        <span class="rt"><span class="meta">${esc(c.duration || c.topics.length + ' topics')}</span><span class="chev">${svg('chev', 22, 2)}</span></span>
+        <span class="ct"><span class="cn" data-k="courses.${i}.name">${nameHTML(c.name)}</span><span class="cl" data-k="courses.${i}.line">${esc(T(c.line))}</span></span>
+        <span class="rt"><span class="meta">${esc(T(c.fee || c.duration) || T('{n} topics', { n: c.topics.length }))}</span><span class="chev">${svg('chev', 22, 2)}</span></span>
       </div>
       <div class="body" id="cb${i}"${op ? '' : ' inert'}><div><div class="bi">
-        <ul>${c.topics.map((t, j) => `<li data-k="courses.${i}.topics.${j}">${esc(t)}</li>`).join('')}</ul>
+        <ul>${c.topics.map((t, j) => `<li data-k="courses.${i}.topics.${j}">${esc(T(t))}</li>`).join('')}</ul>
         ${meta ? `<p class="tags">${meta}</p>` : ''}
         <div class="acts">
           <button type="button" class="add" aria-pressed="${on}">${addLabel(on)}</button>
-          <a class="ask" href="${esc(wa(greet + 'I would like to know more about the ' + c.name + ' course.'))}" target="_blank" rel="noopener">${svg('chat', 18)}<span>Ask about ${esc(c.name)}</span></a>
+          <a class="ask" href="${esc(wa(greet + 'I would like to know more about the ' + c.name + ' course.'))}" target="_blank" rel="noopener">${svg('chat', 18)}<span>${esc(T('Ask about {c}', { c: T(c.name) }))}</span></a>
         </div>
       </div></div></div>
     </article>`;
@@ -718,19 +1026,19 @@ function renderCourses(){
 function renderServices(){
   $('#services').innerHTML = (C.services || []).map((s, i) => `<article class="svc glass" style="--c:${esc(s.color || '#2F6BF0')};--n:${i}" data-s="${i}">
     <div class="sh"><span class="tile" style="--c:${esc(s.color || '#2F6BF0')}">${svg(s.icon)}</span>
-    <div><h3 data-k="services.${i}.name">${esc(s.name)}</h3><span class="cl" data-k="services.${i}.line">${esc(s.line)}</span></div></div>
-    <ul>${s.items.map((t, j) => `<li data-k="services.${i}.items.${j}">${esc(t)}</li>`).join('')}</ul>
-    <a class="ask" href="${esc(wa(greet + 'I need ' + s.name.toLowerCase() + ' for my project.'))}" target="_blank" rel="noopener">${svg('chat', 18)}<span>Discuss your project</span></a>
+    <div><h3 data-k="services.${i}.name">${esc(T(s.name))}</h3><span class="cl" data-k="services.${i}.line">${esc(T(s.line))}</span></div></div>
+    <ul>${s.items.map((t, j) => `<li data-k="services.${i}.items.${j}">${esc(T(t))}</li>`).join('')}</ul>
+    <a class="ask" href="${esc(wa(greet + 'I need ' + s.name.toLowerCase() + ' for my project.'))}" target="_blank" rel="noopener">${svg('chat', 18)}<span>${esc(T('Discuss your project'))}</span></a>
   </article>`).join('');
   if (editing) makeEditable();
 }
-const addLabel = on => on ? `${svg('check', 18, 2.4)}<span>Added to registration</span>` : `${svg('plus', 18, 2.2)}<span>Add to registration</span>`;
+const addLabel = on => on ? `${svg('check', 18, 2.4)}<span>${T('Added to registration')}</span>` : `${svg('plus', 18, 2.2)}<span>${T('Add to registration')}</span>`;
 
 function renderChips(){
-  $('#chips').innerHTML = C.courses.map(c => `<button type="button" class="chip" role="checkbox" aria-checked="${sel.has(c.id)}" data-id="${esc(c.id)}" style="--c:${esc(c.color || '#4DA3FF')}"><span class="box">${svg('check', 16, 2.8)}</span>${esc(c.name)}</button>`).join('');
+  $('#chips').innerHTML = C.courses.map(c => `<button type="button" class="chip" role="checkbox" aria-checked="${sel.has(c.id)}" data-id="${esc(c.id)}" style="--c:${esc(c.color || '#4DA3FF')}"><span class="box">${svg('check', 16, 2.8)}</span>${esc(T(c.name))}</button>`).join('');
 }
 function renderSeg(id, name, list, val){
-  $(id).innerHTML = list.map((m, i) => `<label><input type="radio" name="${name}" id="${name}-${i}" value="${esc(m)}"${m === val ? ' checked' : ''}><span>${esc(m)}</span></label>`).join('');
+  $(id).innerHTML = list.map((m, i) => `<label><input type="radio" name="${name}" id="${name}-${i}" value="${esc(m)}"${m === val ? ' checked' : ''}><span>${esc(T(m))}</span></label>`).join('');
 }
 function renderLogo(){
   const L = C.logo || '';
@@ -739,7 +1047,7 @@ function renderLogo(){
   $('#cube').innerHTML = ('<span class="face">' + inner + '</span>').repeat(6);
 }
 function renderUpdates(){
-  $('#updates').innerHTML = C.updates.map((u, i) => `<li data-k="updates.${i}">${esc(u)}</li>`).join('');
+  $('#updates').innerHTML = C.updates.map((u, i) => `<li data-k="updates.${i}">${esc(T(u))}</li>`).join('');
   const read = store.get(RKEY) || 0;
   $('#badge').textContent = read >= C.updates.length ? '' : String(C.updates.length);
 }
@@ -751,10 +1059,11 @@ function renderContact(){
   $('#call').setAttribute('aria-label', 'Call ' + C.phoneDisplay);
 }
 
+const cityEn = t => (C.cities || []).find(c => UR[c] === t) || t;
 function values(){
   const g = n => (form.elements[n] ? form.elements[n].value : '').trim();
   const r = n => { const x = form.querySelector(`input[name="${n}"]:checked`); return x ? x.value : ''; };
-  return { name: g('name'), phone: g('phone'), city: g('city'), note: g('note'), mode: r('mode'), level: $('#f-level').value, weekend: $('#f-weekend').checked, courses: C.courses.filter(c => sel.has(c.id)).map(c => c.name) };
+  return { name: g('name'), phone: latin(g('phone')), city: cityEn(g('city')), note: g('note'), mode: r('mode'), level: $('#f-level').value, weekend: $('#f-weekend').checked, courses: C.courses.filter(c => sel.has(c.id)).map(c => c.name) };
 }
 function message(){
   const v = values(), L = [greet + 'I want to register for a course.', ''];
@@ -776,7 +1085,7 @@ function progress(){
   const v = values();
   const done = [v.name, v.phone.replace(/\D/g, '').length >= 10, sel.size, v.mode].filter(Boolean).length;
   $('#pbar').style.width = (done / 4 * 100) + '%';
-  $('#ptext').textContent = done === 4 ? 'Ready to send' : done + ' of 4 done';
+  $('#ptext').textContent = done === 4 ? T('Ready to send') : T('{n} of 4 done', { n: done });
 }
 function refresh(){
   $('#send').href = wa(message());
@@ -803,13 +1112,14 @@ function setErr(k, t){
 }
 function validate(){
   const v = values();
-  setErr('name', v.name ? '' : 'Enter your name.');
-  setErr('phone', v.phone.replace(/\D/g, '').length >= 10 ? '' : 'Enter a WhatsApp number with at least 10 digits.');
-  setErr('courses', sel.size ? '' : 'Choose at least one course.');
+  setErr('name', v.name ? '' : T('Enter your name.'));
+  setErr('phone', v.phone.replace(/\D/g, '').length >= 10 ? '' : T('Enter a WhatsApp number with at least 10 digits.'));
+  setErr('courses', sel.size ? '' : T('Choose at least one course.'));
   const bad = !v.name ? '#f-name' : v.phone.replace(/\D/g, '').length < 10 ? '#f-phone' : !sel.size ? '.chip' : null;
   if (bad) $(bad).focus();
   return !bad;
 }
+const ltr = t => lang === 'ur' ? '\u2066' + t + '\u2069' : t;
 const status = t => { $('#status').textContent = t; };
 
 $('#courses').addEventListener('click', e => {
@@ -835,14 +1145,14 @@ form.addEventListener('submit', e => e.preventDefault());
 $('#send').addEventListener('click', e => {
   if (!validate()) { e.preventDefault(); status(''); return; }
   $('#send').href = wa(message());
-  status('WhatsApp is opening with your details. Press send there to finish registering. If it does not open, message ' + C.phoneDisplay + '.');
+  status(T('WhatsApp is opening with your details. Press send there to finish registering. If it does not open, message {p}.', { p: ltr(C.phoneDisplay) }));
 });
 $('#copy').addEventListener('click', async () => {
-  try { await navigator.clipboard.writeText(message()); status('Message copied. Paste it in WhatsApp to ' + C.phoneDisplay + '.'); }
-  catch(e){ status('Copy is blocked here. Send it with the green button, or WhatsApp ' + C.phoneDisplay + '.'); }
+  try { await navigator.clipboard.writeText(message()); status(T('Message copied. Paste it in WhatsApp to {p}.', { p: ltr(C.phoneDisplay) })); }
+  catch(e){ status(T('Copy is blocked here. Send it with the green button, or WhatsApp {p}.', { p: ltr(C.phoneDisplay) })); }
 });
 $('#reset').addEventListener('click', () => {
-  form.reset(); sel.clear(); ['name', 'phone', 'courses'].forEach(k => setErr(k, '')); status(''); syncSel();
+  HTMLFormElement.prototype.reset.call(form); sel.clear(); /* the button id "reset" hides form.reset() */ ['name', 'phone', 'courses'].forEach(k => setErr(k, '')); status(''); syncSel();
 });
 
 /* city suggestions */
@@ -850,14 +1160,14 @@ const city = $('#f-city'), clist = $('#city-list');
 let cityOpts = [], cityAt = -1;
 function cityShow(){
   const q = city.value.trim().toLowerCase();
-  cityOpts = (C.cities || []).filter(c => !q || c.toLowerCase().includes(q)).filter(c => c.toLowerCase() !== q).slice(0, 6);
+  cityOpts = (C.cities || []).filter(c => !q || c.toLowerCase().includes(q) || (UR[c] || '').includes(q)).filter(c => c.toLowerCase() !== q).slice(0, 6);
   cityAt = -1;
-  clist.innerHTML = cityOpts.map((c, i) => `<li role="option" id="city-${i}" aria-selected="false">${esc(c)}</li>`).join('');
+  clist.innerHTML = cityOpts.map((c, i) => `<li role="option" id="city-${i}" aria-selected="false">${esc(T(c))}</li>`).join('');
   const open = cityOpts.length > 0 && document.activeElement === city;
   clist.hidden = !open; city.setAttribute('aria-expanded', open); city.removeAttribute('aria-activedescendant');
 }
 function cityHide(){ clist.hidden = true; city.setAttribute('aria-expanded', 'false'); city.removeAttribute('aria-activedescendant'); }
-function cityPick(i){ city.value = cityOpts[i]; cityHide(); refresh(); }
+function cityPick(i){ city.value = T(cityOpts[i]); cityHide(); refresh(); }
 function cityMove(d){
   if (clist.hidden) { cityShow(); return; }
   cityAt = (cityAt + d + cityOpts.length) % cityOpts.length;
@@ -917,6 +1227,7 @@ function exportHTML(){
 }
 const note = t => { $('#ed-note').textContent = t; };
 function startEdit(){
+  setLang('en');
   editing = true; document.body.classList.add('editing'); $('#editbar').hidden = false;
   $('#ed-phone').value = C.phoneDisplay; makeEditable();
 }
@@ -963,19 +1274,17 @@ $('#ed-done').addEventListener('click', () => {
 /* start */
 renderLogo(); renderCourses(); renderServices(); renderChips(); renderUpdates(); renderContact();
 const Q = C.questions || [];
-$('#ask-l').textContent = C.askLine;
-$('#mtrack').innerHTML = (`<span>${esc(C.askLine)}</span><i class="sep"></i>`).repeat(4);
 let qi = 0;
 const askq = $('#askq'), askform = $('#askform'), press = $('#press');
 function rotate(){
   const el = $('#askrot'); if (!Q.length) return;
   el.classList.remove('in'); void el.offsetWidth;
-  el.textContent = 'Ask: ' + Q[qi % Q.length]; el.classList.add('in'); qi++;
+  el.textContent = T('Ask: {q}', { q: T(Q[qi % Q.length]) }); el.classList.add('in'); qi++;
 }
 const rotTimer = setInterval(rotate, 2800); rotate();
 const askn = $('#askn');
 if (draft.phone) askn.value = draft.phone;
-const askText = () => greet + askq.value.trim() + (askn.value.trim() ? '\n\nMy number: ' + askn.value.trim() : '');
+const askText = () => greet + askq.value.trim() + (askn.value.trim() ? '\n\nMy number: ' + latin(askn.value.trim()) : '');
 function askSync(){
   askform.classList.toggle('has', !!askq.value);
   press.href = wa(askText());
@@ -983,28 +1292,56 @@ function askSync(){
 }
 $('#appline').hidden = isMobile;
 askn.addEventListener('input', () => { $('.askno').classList.remove('bad'); askSync(); hint(''); });
-const hint = t => { $('#askhint').textContent = t; };
-$('#quick').innerHTML = Q.map((q, i) => `<button type="button" data-q="${i}">${esc(q)}</button>`).join('');
+const hint = t => { $('#askhint').textContent = t ? T(t) : ''; };
+function renderAsk(){
+  $('#ask-l').textContent = T(C.askLine);
+  $('#mtrack').innerHTML = (`<span>${esc(T(C.askLine))}</span><i class="sep"></i>`).repeat(4);
+  $('#quick').innerHTML = Q.map((q, i) => `<button type="button" data-q="${i}">${esc(T(q))}</button>`).join('');
+}
+renderAsk();
 $('#quick').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
-  askq.value = Q[+b.dataset.q]; askSync();
+  askq.value = T(Q[+b.dataset.q]); askSync();
   press.classList.add('nudge'); setTimeout(() => press.classList.remove('nudge'), 1600);
   hint(askn.value.trim() ? 'Question added. Press here to send it on WhatsApp.' : 'Question added. Add your number below, then press here.');
 });
 askq.addEventListener('input', () => { askSync(); hint(''); });
 press.addEventListener('click', e => {
   if (!askq.value.trim()) { e.preventDefault(); hint('Type your question first, or tap one of the questions below.'); askq.focus(); return; }
-  if (askn.value.replace(/\D/g, '').length < 10) { e.preventDefault(); $('.askno').classList.add('bad'); hint('Add your WhatsApp number so I can reply to you.'); askn.focus(); return; }
+  if (latin(askn.value).replace(/\D/g, '').length < 10) { e.preventDefault(); $('.askno').classList.add('bad'); hint('Add your WhatsApp number so I can reply to you.'); askn.focus(); return; }
   askSync(); hint(isMobile ? 'Opening your WhatsApp with your message to me. Tap send and it reaches me directly.' : 'Opening WhatsApp Web with your message to me. Tap send and it reaches me directly.');
 });
 askform.addEventListener('submit', e => { e.preventDefault(); press.click(); });
 askn.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); press.click(); } });
 askSync();
 renderSeg('#modes', 'mode', C.modes, draft.mode);
-$('#f-level').innerHTML = '<option value="">Choose your level</option>' + C.levels.map(l => `<option${l === draft.level ? ' selected' : ''}>${esc(l)}</option>`).join('');
+const renderLevels = val => { $('#f-level').innerHTML = `<option value="">${esc(T('Choose your level'))}</option>` + C.levels.map(l => `<option value="${esc(l)}"${l === val ? ' selected' : ''}>${esc(T(l))}</option>`).join(''); };
+renderLevels(draft.level);
 ['name', 'phone', 'city', 'note'].forEach(k => { if (draft[k]) form.elements[k].value = draft[k]; });
 $('#f-weekend').checked = !!draft.weekend;
 syncSel();
+
+/* language switch: remembers the choice; add ?lang=ur to the link to open the page in Urdu */
+const words = [], tw = document.createTreeWalker($('.screen'), NodeFilter.SHOW_TEXT);
+while (tw.nextNode()) { const n = tw.currentNode; if (n.data.trim() && !n.parentElement.closest('[data-render],#lang,.bname')) words.push({ n, en: n.data }); }
+const attrs = [];
+$$('.screen [placeholder],.screen [aria-label],.screen [title],#fab').forEach(e => { if (!e.closest('[data-render]')) ['placeholder', 'aria-label', 'title'].forEach(a => { const v = e.getAttribute(a); if (v && Object.hasOwn(UR, v)) attrs.push([e, a, v]); }); });
+function setLang(to){
+  if (to === lang) return;
+  if (lang === 'en') words.forEach(w => { w.en = w.n.data; });
+  const v = values(); lang = to;
+  const scr = $('.screen'), ur = lang === 'ur';
+  scr.classList.toggle('ur', ur); scr.dir = ur ? 'rtl' : 'ltr'; document.documentElement.lang = lang;
+  $('#lang').textContent = ur ? 'English' : 'اردو'; $('#lang').lang = ur ? 'en' : 'ur';
+  words.forEach(w => { const k = w.en.trim().replace(/\s+/g, ' '); w.n.data = ur && Object.hasOwn(UR, k) ? w.en.replace(w.en.trim(), () => UR[k]) : w.en; });
+  attrs.forEach(([e, a, en]) => e.setAttribute(a, T(en)));
+  renderCourses(); renderServices(); renderChips(); renderUpdates(); renderAsk(); rotate();
+  renderSeg('#modes', 'mode', C.modes, v.mode); renderLevels(v.level); if (v.city) city.value = T(v.city);
+  ['name', 'phone', 'courses'].forEach(k => setErr(k, '')); status(''); hint(''); syncSel();
+}
+$('#lang').addEventListener('click', () => { setLang(lang === 'ur' ? 'en' : 'ur'); store.set(LKEY, lang); });
+const asked = new URLSearchParams(location.search).get('lang');
+if ((asked || store.get(LKEY)) === 'ur') setLang('ur');
 if (location.hash === '#edit') startEdit();
 window.addEventListener('hashchange', () => { if (location.hash === '#edit' && !editing) startEdit(); });
 }
